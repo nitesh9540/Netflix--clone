@@ -1,0 +1,547 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.nitesh{
+        background-image: url(image/IN-en-20260330-TRIFECTA-perspective_81d2307f-4ee1-416d-8721-ac2be7b2da1d_large.jpg) ;
+        height: 100vh;
+        width: 100%;
+        background-size: cover;
+}
+
+.nitesh h1{
+    color: red;
+    font-size: 40px;
+    font-weight: bold;
+    position: relative;
+    left: 60px;
+    top: 40px;
+     margin-top: 50px;
+    
+}
+
+
+
+
+#langauge{
+    /* margin-left: 950px;/ */
+    padding: 6px 10px;
+    /* background: transparent; */
+    border: 1px solid black;
+    position: relative;
+    left:950px;
+    top: 30px;
+
+}
+
+ .singup button{
+    /* margin-left: 1000px; */
+    position: relative;
+    top: 5px;
+    left: 1035px;
+    border: none;
+    padding: 6px 10px;
+    /* border-radius: 15px; */
+    cursor: pointer;
+    background-color: red;
+}
+
+h2{
+    position: relative;
+    top: 100px;
+    text-align: center;
+    color: white;
+    font-style:unset;
+    font-weight: bold;
+    font-size: 50px;
+    /* margin-top: 50px; */
+    /* line-height: 1.3; */
+}
+
+h3{
+    position: relative;
+    top: 110px;
+    text-align: center;
+    color: white;
+}
+
+p{
+    position: relative;
+    top: 120px;
+    text-align: center;
+    color: white;
+}
+
+.search{
+    text-align: center;
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+#email{
+    padding: 12px;
+    width: 350px;
+    /* border: none; */
+    /* outline: none; */
+    background: rgba(0,0,0,0.6);
+    color: white;
+    position: relative;
+    top: 130px;
+}
+
+.search button{
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    position: relative;
+    top: 130px;
+}
+
+.anime{
+    height: 300px;
+    width: 200px;
+}
+
+.heros img{
+    position: relative;
+    top:350px;
+    
+    
+}
+.trending{
+
+  /* object-fit: cover; */
+  /* border-radius: 10px; */
+  /* flex-shrink: 0;        */
+  /* transition: transform 0.3s; */
+  /* margin-left: 40px; */
+  /* margin-top: 80px; */
+
+  /* display: flex; */
+    /* gap: 10px; */
+    /* overflow-x: auto;  */
+
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;  /* scroll bhi aa jayega */
+    padding: 20px;
+    opacity: 1;
+    z-index: 10;
+
+
+    
+}
+
+.movies {
+
+    /* border-radius: 10px; */
+    /* box-shadow: 5px 5px 15px rgba(68, 10, 10, 0.1); */
+
+    /* display: flex; */
+    /* gap: 10px; */
+    overflow-x: auto;
+    /* background: rgba(0,0,0,0.6); */
+    background-color: black;
+    
+}
+
+
+.card{
+   position: relative;
+    /* min-width: 200px; */
+    /* height: 300px; */
+}
+
+.card img{
+    /* width: 100%; */
+    /* height: 100%; */
+    border-radius: 10px;
+}
+
+.card:hover{
+    transform: scale(1.2) translateY(-30px);
+    opacity: 1;
+    z-index: 10;
+}
+
+#heding h1{
+    color: white;
+    font-size: 30px;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+.number{
+    color: white;
+    position:absolute;
+    bottom: 10px;
+    left: 10px;
+    font-size: 80px;
+    font-weight: bold;
+    color: white;
+    opacity: 0.8;
+
+    /* outline effect (Netflix style) */
+    -webkit-text-stroke: 2px black;
+
+}
+
+
+/* next */
+.option{
+    padding: 50px;
+    background: black;
+    color: white;
+}
+
+
+.cards{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+
+ .box1{
+    padding: 30px;
+    height: 350px;
+    width: 250px;
+
+    background: linear-gradient(135deg, #1c1c3c, #2a0f1f);
+    border-radius: 15px;
+
+    box-shadow: 0 0 20px rgba(0,0,0,0.6);
+
+    transition: 0.3s;
+    position: relative;
+}
+
+
+.box1:hover{
+    transform: translateY(-10px);
+}
+
+.box1 h2{
+    position: relative;
+    top:10px;
+    font-size:40px;
+}
+
+
+.p2{
+
+    position: relative;
+    top:10px;
+    color: gray;
+    font-size: 14px;
+    line-height: 1.5;
+
+}
+
+/* box2 */
+
+
+.box2{
+    padding: 30px;
+    height: 350px;
+    width:250px;
+
+    background: linear-gradient(135deg, #1c1c3c, #2a0f1f);
+    border-radius: 15px;
+
+    box-shadow: 0 0 20px rgba(0,0,0,0.6);
+
+    transition: 0.3s;
+    position: relative;
+    right: 280px;
+}
+  
+.box2 h3{
+    position: relative;
+    top:10px;
+    font-size:35px;
+}
+.p3{
+
+    position: relative;
+    top:10px;
+    color: gray;
+    font-size: 14px;
+    line-height: 1.5;
+
+}
+
+/* box3 */
+
+.box3{
+    padding: 30px;
+    height: 350px;
+    width:250px;
+
+    background: linear-gradient(135deg, #1c1c3c, #2a0f1f);
+    border-radius: 15px;
+
+    box-shadow: 0 0 20px rgba(0,0,0,0.6);
+
+    transition: 0.3s;
+    position: relative;
+    left:620px;
+    bottom: 370px;
+
+}
+  
+.box3 h4{
+    position: relative;
+    top:10px;
+    font-size:35px;
+}
+.p4{
+
+    position: relative;
+    top:10px;
+    color: gray;
+    font-size: 14px;
+    line-height: 1.5;
+
+}
+
+/* box4 */
+
+
+.box4{
+    padding: 30px;
+    height: 350px;
+    width:250px;
+
+    background: linear-gradient(135deg, #1c1c3c, #2a0f1f);
+    border-radius: 15px;
+
+    box-shadow: 0 0 20px rgba(0,0,0,0.6);
+
+    transition: 0.3s;
+    position: relative;
+    left: 340px;
+    /* right: 500px; */
+    bottom: 370px;
+
+}
+  
+.box4 h5{
+    position: relative;
+    top:10px;
+    font-size:35px;
+}
+.p5{
+
+    position: relative;
+    top:10px;
+    color: gray;
+    font-size: 14px;
+    line-height: 1.5;
+
+}
+
+
+/* next page */
+
+.p1{
+    color: black;
+    font-size: 30px;
+    height: 200px;
+    width: 300px;
+    border-radius: 2px solid red;
+}
+
+
+/* narutp */
+
+body{
+    background-color: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Main container */
+.naruto{
+    width: 75%;
+    margin: auto;
+    padding: 40px 0;
+}
+
+/* Heading */
+.naruto h1{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+/* Each box */
+.naruto-box{
+    margin-bottom: 8px;
+}
+
+/* Question button */
+.question{
+    width: 100%;
+    background-color: #2d2d2d;
+    color: white;
+    font-size: 22px;
+    padding: 22px;
+    border: none;
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+/* Hover effect */
+.question:hover{
+    background-color: #414141;
+}
+
+/* Plus icon */
+.question span{
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* Answer */
+.answer{
+    background-color: #2d2d2d;
+    font-size: 18px;
+    padding: 20px;
+    display: none;
+    margin-top: 2px;
+    line-height: 1.5;
+}
+
+
+/* itadchdui */
+
+.email-section{
+    text-align: center;
+    margin: 50px 0;
+}
+
+/* Heading */
+.heading{
+    font-size: 15px;
+    margin-bottom: 150px;
+}
+
+/* Input + button container */
+.email-box{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* Input field */
+.email-box input{
+    width: 400px;
+    padding: 15px;
+    font-size: 16px;
+    background: black;
+    border: 1px solid #555;
+    color: white;
+}
+
+/* Button */
+.email-box button{
+    background: red;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.email-box button:hover{
+    background: #e50914;
+}
+
+/* furur */
+.footer{
+    background-color: black;
+    color: #b3b3b3;
+    padding: 50px 100px;
+    font-family: Arial, sans-serif;
+}
+
+/* Call text */
+.footer .call{
+    margin-bottom: 150px;
+    font-size: 16px;
+    position: relative;
+    right: 420px;
+    
+}
+
+.footer .call span{
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/* Links grid */
+.footer-links{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.footer-links ul{
+    list-style: none;
+}
+
+.footer-links ul li{
+    margin-bottom: 12px;
+}
+
+.footer-links ul li a{
+    color: #b3b3b3;
+    text-decoration: underline;
+    font-size: 14px;
+}
+
+/* Language select */
+.lang{
+    margin-top: 30px;
+    padding: 8px 15px;
+    background: black;
+    color: white;
+    border: 1px solid #555;
+}
+
+/* Country text */
+.country{
+    margin-top: 20px;
+    font-size: 14px;
+    position: relative;
+    right: 500px;
+    top: 5px;
+}
+
+/* Captcha text */
+.bicap{
+    margin-top: 20px;
+    font-size: 12px;
+    color: #8c8c8c;
+    position: relative;
+    right: 350px;
+    top: 10px;
+}
+body{
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden ;
+}
+
